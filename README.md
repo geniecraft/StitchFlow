@@ -1,10 +1,10 @@
 # StitchFlow
 
-![CI Build](https://github.com)
-![Java](https://shields.io)
-![Spring Boot](https://shields.io)
-![PostgreSQL](https://shields.io)
-![License](https://shields.io)
+[![CI Build](https://github.com/geniecraft/StitchFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/geniecraft/StitchFlow/actions/workflows/ci.yml)
+![Java](https://img.shields.io/badge/Java-21-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-green)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 Система учета сдельной выработки, автоматического формирования отгрузок и расчета заработной платы для швейного
 производства.

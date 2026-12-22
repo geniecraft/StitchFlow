@@ -18,7 +18,7 @@ jobs:
           POSTGRES_USER: stitchflow_user
           POSTGRES_PASSWORD: stitchflow_password
         ports:
-          - 5432:5432
+          - 5433:5432
         options: >-
           --health-cmd pg_isready
           --health-interval 10s
