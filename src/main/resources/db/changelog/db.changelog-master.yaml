@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/01-create-production-tables.sql
+  - include:
+      file: db/changelog/02-create-payroll-tables.sql
+  - include:
+      file: db/changelog/03-insert-initial-data.sql
